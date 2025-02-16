@@ -35,5 +35,5 @@ The linked chests are very efficient (UPS).
 
 # A complete medium size base using smart chest (1300 spm)
 
-The [demonstration game](https://drive.google.com/file/d/1tildhHZj4zsGQ-I33X9oPJcr6iIbI3TY/view?usp=sharing)
+The [demonstration game](https://drive.google.com/uc?export=download&id=1tildhHZj4zsGQ-I33X9oPJcr6iIbI3TY)
 (now use filters)
